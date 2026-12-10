@@ -1,0 +1,76 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e8e0ff, #f8f6ff);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.Weather {
+  max-width: 550px;
+  margin: 60px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+h1 {
+  color: #272142;
+  font-size: 32px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background: #885df1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 22px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #7045d6;
+}
+
+.WeatherResult {
+  margin-top: 30px;
+  color: #272142;
+}
+
+.temperature {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+  color: #777;
+}
+
+li {
+  text-transform: capitalize;
+}
